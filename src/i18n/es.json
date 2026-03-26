@@ -1,0 +1,118 @@
+{
+    "nav": {
+        "recent": "Reciente",
+        "top": "Destacados",
+        "myAppointments": "Mis Citas",
+        "myProperties": "Mis Propiedades",
+        "dashboard": "Panel",
+        "search": "buscar",
+        "login": "Iniciar sesión",
+        "logout": "Cerrar sesión"
+    },
+    "home": {
+        "title": "Listado de Propiedades",
+        "noProperties": "No se encontraron propiedades.",
+        "view": "Ver",
+        "perMonth": "/ mes"
+    },
+    "login": {
+        "title": "Iniciar sesión",
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "signIn": "Iniciar sesión",
+        "noAccount": "¿No tienes cuenta?",
+        "registerHere": "Registrarse aquí",
+        "invalidCredentials": "Correo electrónico o contraseña inválidos",
+        "loginError": "Error al iniciar sesión"
+    },
+    "register": {
+        "title": "Registrarse",
+        "name": "Nombre",
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "phone": "Teléfono",
+        "role": "Rol",
+        "tenant": "Inquilino",
+        "owner": "Propietario",
+        "signUp": "Registrarse",
+        "hasAccount": "¿Ya tienes cuenta?",
+        "loginHere": "Inicia sesión aquí",
+        "success": "¡Registro exitoso! Por favor inicia sesión.",
+        "error": "Error en el registro"
+    },
+    "property": {
+        "details": "Página de Detalles de Propiedad",
+        "city": "Ciudad",
+        "type": "Tipo",
+        "status": "Estado",
+        "verified": "Verificado",
+        "yes": "Sí",
+        "no": "No",
+        "bookAppointment": "Reservar Cita",
+        "loginRequired": "Inicia sesión primero para reservar una cita.",
+        "onlyTenants": "Solo los inquilinos pueden reservar citas."
+    },
+    "appointments": {
+        "title": "Detalles de Citas",
+        "property": "Propiedad",
+        "status": "Estado",
+        "date": "Fecha",
+        "time": "Hora",
+        "action": "Acción",
+        "update": "actualizar",
+        "cancel": "cancelar",
+        "cancelConfirm": "¿Cancelar esta cita?",
+        "bookTitle": "Reservar Cita",
+        "pickDate": "Seleccionar Fecha",
+        "submit": "Enviar Solicitud",
+        "success": "¡Cita solicitada exitosamente!",
+        "error": "Error al reservar cita."
+    },
+    "owner": {
+        "myPropertyListing": "Mi Listado de Propiedades",
+        "addNewProperty": "Agregar nueva propiedad",
+        "addPropertyForm": "Formulario de Agregar Propiedad",
+        "propertyTitle": "Título de propiedad",
+        "propertyType": "Tipo",
+        "bedrooms": "Habitaciones",
+        "bathrooms": "Baños",
+        "area": "Área",
+        "propertyImageUrl": "URL de imagen",
+        "location": "Ubicación",
+        "city": "Ciudad",
+        "description": "Descripción",
+        "price": "Precio",
+        "addProperty": "Agregar Propiedad",
+        "update": "actualizar",
+        "delete": "eliminar",
+        "availability": "disponibilidad",
+        "verificationStatus": "estado verificación(por admin)"
+    },
+    "admin": {
+        "dashboard": "Panel de Administración",
+        "totalUsers": "Total Usuarios",
+        "totalProperties": "Total Propiedades",
+        "totalVerificationPending": "Verificación Pendiente",
+        "recentUsers": "Usuarios Recientes",
+        "recentProperties": "Propiedades Recientes",
+        "manageUsers": "Gestionar Usuarios",
+        "manageProperty": "Gestionar Propiedades",
+        "manageAppointments": "Gestionar Citas",
+        "userDetails": "Detalles de usuario",
+        "role": "Rol",
+        "updateUser": "actualizar",
+        "deleteUser": "eliminar",
+        "verify": "verificar",
+        "propertyDetails": "Detalles de propiedad",
+        "updateUserForm": "Formulario de Actualización",
+        "name": "Nombre",
+        "submit": "Enviar"
+    },
+    "footer": {
+        "copyright": "derechos de autor @Rentify"
+    },
+    "common": {
+        "loading": "Cargando...",
+        "language": "Idioma"
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "nav": {
+        "recent": "Recent",
+        "top": "Top",
+        "myAppointments": "My Appointments",
+        "myProperties": "My Properties",
+        "dashboard": "Dashboard",
+        "search": "search",
+        "login": "Login",
+        "logout": "Logout"
+    },
+    "home": {
+        "title": "Property Listings",
+        "noProperties": "No properties found.",
+        "view": "View",
+        "perMonth": "/ month"
+    },
+    "login": {
+        "title": "Login",
+        "email": "Email",
+        "password": "Password",
+        "signIn": "Sign In",
+        "noAccount": "Don't have an account?",
+        "registerHere": "Register here",
+        "invalidCredentials": "Invalid email or password",
+        "loginError": "Login error"
+    },
+    "register": {
+        "title": "Register",
+        "name": "Name",
+        "email": "Email",
+        "password": "Password",
+        "phone": "Phone",
+        "role": "Role",
+        "tenant": "Tenant",
+        "owner": "Property Owner",
+        "signUp": "Sign Up",
+        "hasAccount": "Already have an account?",
+        "loginHere": "Login here",
+        "success": "Registration successful! Please login.",
+        "error": "Registration failed"
+    },
+    "property": {
+        "details": "Property Details Page",
+        "city": "City",
+        "type": "Type",
+        "status": "Status",
+        "verified": "Verified",
+        "yes": "Yes",
+        "no": "No",
+        "bookAppointment": "Book Appointment",
+        "loginRequired": "Please login first to book an appointment.",
+        "onlyTenants": "Only tenants can book appointments."
+    },
+    "appointments": {
+        "title": "Appointment details",
+        "property": "Property",
+        "status": "Status",
+        "date": "Date",
+        "time": "Time",
+        "action": "Action",
+        "update": "update",
+        "cancel": "cancel",
+        "cancelConfirm": "Cancel this appointment?",
+        "bookTitle": "Book Appointment",
+        "pickDate": "Pick a Date",
+        "submit": "Submit Request",
+        "success": "Appointment requested successfully!",
+        "error": "Error booking appointment."
+    },
+    "owner": {
+        "myPropertyListing": "My Property Listing",
+        "addNewProperty": "Add new property",
+        "addPropertyForm": "Add Property Form",
+        "propertyTitle": "Property title",
+        "propertyType": "Type",
+        "bedrooms": "Bedrooms",
+        "bathrooms": "Bathrooms",
+        "area": "Area",
+        "propertyImageUrl": "Property image url",
+        "location": "Location",
+        "city": "City",
+        "description": "Description",
+        "price": "Price",
+        "addProperty": "Add Property",
+        "update": "update",
+        "delete": "delete",
+        "availability": "availability",
+        "verificationStatus": "verification status(by admin)"
+    },
+    "admin": {
+        "dashboard": "Admin Dashboard",
+        "totalUsers": "Total Users",
+        "totalProperties": "Total Properties",
+        "totalVerificationPending": "Total Verification Pending",
+        "recentUsers": "Recent Users",
+        "recentProperties": "Recent Properties",
+        "manageUsers": "Manage Users",
+        "manageProperty": "Manage Property",
+        "manageAppointments": "Manage Appointments",
+        "userDetails": "User details",
+        "role": "Role",
+        "updateUser": "update",
+        "deleteUser": "delete",
+        "verify": "verify",
+        "propertyDetails": "Property details",
+        "updateUserForm": "Update User Details Form",
+        "name": "Name",
+        "submit": "Submit"
+    },
+    "footer": {
+        "copyright": "copyright @Rentify"
+    },
+    "common": {
+        "loading": "Loading...",
+        "language": "Language"
+    }
+}

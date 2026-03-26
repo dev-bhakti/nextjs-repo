@@ -1,0 +1,118 @@
+{
+    "nav": {
+        "recent": "Récent",
+        "top": "Top",
+        "myAppointments": "Mes Rendez-vous",
+        "myProperties": "Mes Propriétés",
+        "dashboard": "Tableau de bord",
+        "search": "rechercher",
+        "login": "Connexion",
+        "logout": "Déconnexion"
+    },
+    "home": {
+        "title": "Liste des Propriétés",
+        "noProperties": "Aucune propriété trouvée.",
+        "view": "Voir",
+        "perMonth": "/ mois"
+    },
+    "login": {
+        "title": "Connexion",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "signIn": "Se connecter",
+        "noAccount": "Pas de compte?",
+        "registerHere": "Inscrivez-vous ici",
+        "invalidCredentials": "E-mail ou mot de passe invalide",
+        "loginError": "Erreur de connexion"
+    },
+    "register": {
+        "title": "S'inscrire",
+        "name": "Nom",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "phone": "Téléphone",
+        "role": "Rôle",
+        "tenant": "Locataire",
+        "owner": "Propriétaire",
+        "signUp": "S'inscrire",
+        "hasAccount": "Vous avez déjà un compte?",
+        "loginHere": "Connectez-vous ici",
+        "success": "Inscription réussie! Veuillez vous connecter.",
+        "error": "Échec de l'inscription"
+    },
+    "property": {
+        "details": "Page de Détails de Propriété",
+        "city": "Ville",
+        "type": "Type",
+        "status": "Statut",
+        "verified": "Vérifié",
+        "yes": "Oui",
+        "no": "Non",
+        "bookAppointment": "Réserver un Rendez-vous",
+        "loginRequired": "Veuillez vous connecter pour réserver un rendez-vous.",
+        "onlyTenants": "Seuls les locataires peuvent réserver des rendez-vous."
+    },
+    "appointments": {
+        "title": "Détails des Rendez-vous",
+        "property": "Propriété",
+        "status": "Statut",
+        "date": "Date",
+        "time": "Heure",
+        "action": "Action",
+        "update": "modifier",
+        "cancel": "annuler",
+        "cancelConfirm": "Annuler ce rendez-vous?",
+        "bookTitle": "Réserver un Rendez-vous",
+        "pickDate": "Choisir une Date",
+        "submit": "Soumettre la Demande",
+        "success": "Rendez-vous demandé avec succès!",
+        "error": "Erreur lors de la réservation."
+    },
+    "owner": {
+        "myPropertyListing": "Mes Annonces",
+        "addNewProperty": "Ajouter une propriété",
+        "addPropertyForm": "Formulaire d'Ajout",
+        "propertyTitle": "Titre de la propriété",
+        "propertyType": "Type",
+        "bedrooms": "Chambres",
+        "bathrooms": "Salles de bain",
+        "area": "Superficie",
+        "propertyImageUrl": "URL de l'image",
+        "location": "Emplacement",
+        "city": "Ville",
+        "description": "Description",
+        "price": "Prix",
+        "addProperty": "Ajouter la Propriété",
+        "update": "modifier",
+        "delete": "supprimer",
+        "availability": "disponibilité",
+        "verificationStatus": "statut vérification(par admin)"
+    },
+    "admin": {
+        "dashboard": "Tableau de Bord Admin",
+        "totalUsers": "Total Utilisateurs",
+        "totalProperties": "Total Propriétés",
+        "totalVerificationPending": "Vérification en Attente",
+        "recentUsers": "Utilisateurs Récents",
+        "recentProperties": "Propriétés Récentes",
+        "manageUsers": "Gérer Utilisateurs",
+        "manageProperty": "Gérer Propriétés",
+        "manageAppointments": "Gérer Rendez-vous",
+        "userDetails": "Détails utilisateur",
+        "role": "Rôle",
+        "updateUser": "modifier",
+        "deleteUser": "supprimer",
+        "verify": "vérifier",
+        "propertyDetails": "Détails de propriété",
+        "updateUserForm": "Formulaire de Mise à Jour",
+        "name": "Nom",
+        "submit": "Soumettre"
+    },
+    "footer": {
+        "copyright": "droits d'auteur @Rentify"
+    },
+    "common": {
+        "loading": "Chargement...",
+        "language": "Langue"
+    }
+}
